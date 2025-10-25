@@ -13,13 +13,12 @@ name = "ev-reth"
 path = "src/main.rs"
 
 [dependencies]
-# Core evolve crates
-ev-node = { path = "../../crates/node" }
-ev-common = { path = "../../crates/common" }
+# Core evolve crates from upstream
+ev-node.workspace = true
+ev-common.workspace = true
 ev-revm.workspace = true
-evolve-ev-reth = { path = "../../crates/evolve" }
-
-ev-precompiles = { path = "../../crates/ev-precompiles" }
+evolve-ev-reth.workspace = true
+ev-precompiles.workspace = true
 
 # Reth CLI and core dependencies
 reth-cli-util.workspace = true

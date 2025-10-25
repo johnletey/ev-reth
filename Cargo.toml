@@ -2,12 +2,6 @@
 resolver = "2"
 members = [
   "bin/ev-reth",
-    "crates/common",
-    "crates/evolve",
-    "crates/node",
-    "crates/tests",
-    "crates/ev-precompiles",
-    "crates/ev-revm",
 ]
 
 [workspace.package]
@@ -70,7 +64,12 @@ reth-rpc-api = { git = "https://github.com/paradigmxyz/reth.git", tag = "v1.7.0"
 reth-rpc-builder = { git = "https://github.com/paradigmxyz/reth.git", tag = "v1.7.0" }
 reth-rpc-engine-api = { git = "https://github.com/paradigmxyz/reth.git", tag = "v1.7.0" }
 
-ev-revm = { path = "crates/ev-revm" }
+# Ev-reth crates from upstream
+ev-common = { git = "https://github.com/evstack/ev-reth.git", tag = "v0.1.0" }
+ev-node = { git = "https://github.com/evstack/ev-reth.git", tag = "v0.1.0" }
+evolve-ev-reth = { git = "https://github.com/evstack/ev-reth.git", tag = "v0.1.0" }
+ev-precompiles = { git = "https://github.com/evstack/ev-reth.git", tag = "v0.1.0" }
+ev-revm = { git = "https://github.com/evstack/ev-reth.git", tag = "v0.1.0" }
 
 
 # Consensus dependencies
